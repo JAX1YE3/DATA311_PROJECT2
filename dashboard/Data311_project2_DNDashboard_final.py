@@ -35,7 +35,7 @@ with map_container:
         text="Region",
         color="Population",
         size="Population",
-        color_continuous_scale=px.colors.sequential.Plasma, 
+        color_continuous_scale=px.colors.sequential.Viridis_r, 
         size_max=30,
         zoom=8.5, # Slightly zoomed out so Fortuna & Trinidad both fit nicely!
         center={"lat": 40.83, "lon": -124.10},
