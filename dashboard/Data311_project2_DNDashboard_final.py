@@ -53,7 +53,7 @@ with map_container:
         if row["Bus Available"]:
             is_selected = row["is_selected"]
             #highlighter
-            line_color = "#57b57b" if is_selected else "royalblue"
+            line_color = "#df6c06" if is_selected else "royalblue"
             line_width = 5 if is_selected else 2.5
             line_opacity = 1.0 if is_selected else 0.75
             marker_size = 13 if is_selected else 9
@@ -94,7 +94,7 @@ with map_container:
             mode="markers+text",
             lon=[cph_lon],
             lat=[cph_lat],
-            marker=dict(size=16, color="gold"),
+            marker=dict(size=16, color="orange", symbol = "star"),
             text=["Cal Poly Humboldt"],
             textposition="top right",
             name="Cal Poly Humboldt Campus",
